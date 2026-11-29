@@ -111,7 +111,7 @@ Self-supervised learning on simulated cryo-ET data: **TomoFind** <!-- .element: 
 <video data-src="img/data_simulation/simulated_zslices.mp4" data-autoplay loop muted></video>
 </div>
 
-<a href="https://www.nature.com/articles/s41592-023-01878-z" class="citation">~130 PDB_IDs from Rice, G., Wagner *et al.* Nat Methods 2023</a>
+<a href="https://www.nature.com/articles/s41592-023-01878-z" class="citation">~130 PDB_IDs from Rice, Wagner *et al.* Nature Methods 2023</a>
 
 ---
 ### SSL on simulated cryo-ET data: encoder
@@ -234,7 +234,7 @@ Particle type = type of majority of k-closest neighbours
 
 Compare embeddings of **TomoFind**<!-- .element: class="tfblue" --> & **TomoTwin**<!-- .element: class="orange" --> **at ground-truth coordinates**
 
-<a href="https://www.nature.com/articles/s41592-023-01878-z" class="citation">~130 PDB_IDs from Rice, G., Wagner *et al.* Nat Methods 2023</a>
+<a href="https://www.nature.com/articles/s41592-023-01878-z" class="citation">Rice, Wagner *et al.* Nature Methods 2023</a>
 
 ---
 ### Crowding robustness Q2: Do embeddings distinguish different particle types in real data?
