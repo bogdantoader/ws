@@ -17,7 +17,7 @@ Title: Bogdan Toader
 * computer vision, inverse problems, optimisation, numerical analysis
 
 <i class="fa-solid fa-envelope"></i> Email: [`btoader@mrclmb.ac.uk`](mailto:btoader@mrclmb.ac.uk) </br>
-<i class="fa-solid fa-file"></i> Curriculum Vitae: [June 2026](CV_BogdanToader_2026_06.pdf)
+<i class="fa-solid fa-file"></i> Curriculum Vitae: [November 2026](CV_BogdanToader_2026_11.pdf)
 
 <i class="ai ai-google-scholar ai-x"></i>
 [Google Scholar](https://scholar.google.co.uk/citations?user=X76IzDMAAAAJ&hl=en) |
@@ -32,7 +32,7 @@ Title: Bogdan Toader
 
 ## About 
 
-I am a postdoctoral scientist at the [MRC Laboratory of Molecular Biology](https://www2.mrc-lmb.cam.ac.uk), developing computational methods for [cryo-ET](https://en.wikipedia.org/wiki/Cryogenic_electron_tomography) in the groups of [Dr Sjors Scheres](https://www2.mrc-lmb.cam.ac.uk/groups/scheres/) and [Dr Tanmay Bharat](https://www2.mrc-lmb.cam.ac.uk/groups/bharat/).
+I am a postdoctoral scientist at the [MRC Laboratory of Molecular Biology](https://mrclmb.ac.uk), developing computational methods for [cryo-ET](https://en.wikipedia.org/wiki/Cryogenic_electron_tomography) in the groups of [Dr Sjors Scheres](https://www2.mrc-lmb.cam.ac.uk/groups/scheres/) and [Dr Tanmay Bharat](https://www2.mrc-lmb.cam.ac.uk/groups/bharat/).
 
 Previously:
   * Postdoc in the [Department of Statistics and Data Science](https://statistics.yale.edu)
@@ -56,7 +56,7 @@ in collaboration with the
 
 ## Research 
 
-A recent talk from the 2026 CCP-EM Spring Symposium on my current work is below:
+A recent talk from the 2026 CCP-EM Spring Symposium on my current work is below (slides [here](talks/26ccpem)):
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/3dNW0W5WHS0?start=52" title="Self-supervised spatial features for protein detection in crowded cryo-ET tomograms | Bogdan Toader" loading="lazy" allow="clipboard-write; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -80,7 +80,7 @@ For a complete list of publications, see [<i class="ai ai-google-scholar ai-x"><
     The microscope is the mask: privileged views and labels from a cryo-ET forward model
     </i></a></br>
     <b>B. Toader</b>, K. Jamali, T.A.M. Bharat, S.H.W. Scheres</br>
-    preprint, 2026
+    NeurIPS 2026 Workshop Sim2Science: ML with Imperfect Scientific Models, 2026
     </br>
   </li></br>
   <li>
