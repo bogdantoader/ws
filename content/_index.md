@@ -80,8 +80,10 @@ For a complete list of publications, see [<i class="ai ai-google-scholar ai-x"><
     The microscope is the mask: privileged views and labels from a cryo-ET forward model
     </i></a></br>
     <b>B. Toader</b>, K. Jamali, T.A.M. Bharat, S.H.W. Scheres</br>
-    NeurIPS 2026 Workshop Sim2Science: ML with Imperfect Scientific Models, 2026
+    NeurIPS 2026 Workshop <a href="https://www.sim2science.com">Sim2Science</a>: ML with Imperfect Scientific Models, 2026
     </br>
+    <a href="https://openreview.net/pdf?id=Q2Ycc9oI8F">[workshop paper]</a>
+    <a href="https://arxiv.org/abs/2609.04325">[arXiv extended paper]</a>
   </li></br>
   <li>
     <a href="https://doi.org/10.1107/S205979832500511X"><i>
@@ -90,7 +92,7 @@ For a complete list of publications, see [<i class="ai ai-google-scholar ai-x"><
     <b>B. Toader</b>, M. A. Brubaker, R. R. Lederman </br>
     Acta Crystallographica Section D Structural Biology, 2025
     </br>
-    <a href="https://arxiv.org/abs/2311.16100"><i>arXiv:2311.16100</i></a>
+    <a href="https://arxiv.org/abs/2311.16100">[arXiv]</a>
   </li></br>
 
   <li>
