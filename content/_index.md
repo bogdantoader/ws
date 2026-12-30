@@ -59,7 +59,10 @@ in collaboration with the
 A recent talk from the 2026 CCP-EM Spring Symposium on my current work is below (slides [here](talks/26ccpem)):
 
 <div class="video-embed">
-  <iframe src="https://www.youtube.com/embed/3dNW0W5WHS0?start=52" title="Self-supervised spatial features for protein detection in crowded cryo-ET tomograms | Bogdan Toader" loading="lazy" allow="clipboard-write; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <!-- YouTube loads only after a click, see foot_custom.html in the theme -->
+  <a href="https://www.youtube.com/watch?v=3dNW0W5WHS0&amp;t=52s" data-embed="https://www.youtube.com/embed/3dNW0W5WHS0?start=52&amp;autoplay=1" title="Self-supervised spatial features for protein detection in crowded cryo-ET tomograms | Bogdan Toader">
+    <img src="/img/talk-ccpem-2026.webp" alt="Play video: Self-supervised spatial features for protein detection in crowded cryo-ET tomograms" width="2240" height="1260" loading="lazy">
+  </a>
 </div>
 
 For a complete list of publications, see [<i class="ai ai-google-scholar ai-x"></i> Google Scholar](https://scholar.google.co.uk/citations?user=X76IzDMAAAAJ&hl=en).

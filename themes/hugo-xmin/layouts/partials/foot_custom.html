@@ -1,2 +1,20 @@
 <!-- <script src="/js/math-code.js"></script> -->
 <!-- <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script> -->
+<script>
+  // Video previews: replace the image with the YouTube player when clicked.
+  // Without JavaScript, or with cmd/ctrl-click, the link opens the video on YouTube.
+  document.querySelectorAll('.video-embed a[data-embed]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      const player = document.createElement('iframe');
+      player.src = link.dataset.embed;
+      player.title = link.title;
+      player.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      player.allowFullscreen = true;
+      link.replaceWith(player);
+      player.focus();
+    });
+  });
+</script>
