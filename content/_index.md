@@ -2,13 +2,13 @@
 Title: Bogdan Toader
 ---
 <a name="top"></a>
-<img src="/img/lmb-logo-transparent.png" id="lmb-logo" alt="LMB logo"/>
+<img src="/img/lmb-logo-transparent.webp" id="lmb-logo" alt="LMB logo"/>
 
 # Bogdan Toader
 
 ### Marie Skłodowska-Curie (MSCA) Postdoctoral Fellow </br> MRC Laboratory of Molecular Biology
 
-<img src="/img/me_cropped_2.jpg" id="my-photo" alt="Bogdan"/>
+<img src="/img/me_cropped_2.webp" id="my-photo" alt="Bogdan"/>
 
 **Research interests:** 
 
