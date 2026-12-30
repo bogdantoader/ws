@@ -1,22 +1,24 @@
-Hugo website, with XMIN (https://xmin.yihui.name) theme.
+# btoader.com
 
-While developing, run:
+Hugo website, with a customised copy of the [XMin](https://xmin.yihui.org) theme
+(in `themes/hugo-xmin`).
 
-`hugo server -D`
+## Develop
 
-which will start a server locally.
+    hugo server
 
-To generate the website, change the baseUrl property in config.toml so that
-it uses the correct one (bogdantoader.github.io) then run
+This starts a local server at http://localhost:1313. Add `-D` to also show
+draft pages, which are left out of the published site.
 
-`hugo --theme=hugo-xmin`
+## Publish
 
-which will generate all the files in the 'public' directory. Then simply
-copy those files to the github.io repo, push and 
-access the website at
+Commit and push to `master`. The site is hosted on Cloudflare, and
+https://btoader.com updates by itself shortly after a push.
 
-https://bogdantoader.github.io
+## Where things are
 
-The stuff to edit is in the 'content' folder.
-
-
+- `content`: the pages. The homepage is `_index.md`, its images are in `img`.
+- `static`: files published as they are: CV, papers, and talks.
+- `static/talks/26ccpem`: reveal.js slides. Edit `slides.md` and `custom.css`, and see
+  `movies_encoding.txt` for how to encode videos.
+- `themes/hugo-xmin/static/css/icons.css`: the icons in use, and how to add one.
