@@ -14,7 +14,7 @@ CCP-EM Spring Symposium\
 ---
 ### Challenge: comprehensive identification of structures in cryo-ET tomograms
 
-<img data-src="img/nmar_andriko.jpg" alt="N. Maritimus image from von Kugelgen paper" height="600">
+<img data-src="img/nmar_andriko.webp" alt="N. Maritimus image from von Kugelgen paper" height="600">
 
 Ribosomes and S-layer proteins are abundant and high-contrast,\
 but what about the **smaller, rarer proteins in the crowded cellular environment**?
@@ -49,7 +49,7 @@ Current approaches:
 Lots of available data
 
 <img data-src="img/pdb_growth.webp" alt="PDB growth" height="500" class="fragment" data-fragment-index="1">
-<img data-src="img/alphafold_db.jpg" alt="AlphaFold DB" height="500" class="fragment" data-fragment-index="2">
+<img data-src="img/alphafold_db.webp" alt="AlphaFold DB" height="500" class="fragment" data-fragment-index="2">
 
 Why not use it? <!-- .element: class="fragment green" data-fragment-index="3"-->
 
@@ -426,7 +426,7 @@ Idea: reference-free particle detection
 <span>Tomogram</span>
 <strong class="tfblue">TomoFind feature norm</strong>
 <strong class="orange">TomoTwin feature norm</strong>
-<img data-src="img/r3d/tomogram_19159_stride4_maxdistfeat4/slice_tomogram_clean_z110.webp" alt="Tomogram slice">
+<img data-src="img/r3a/tomogram_19159_stride4_maxdistfeat4/slice_tomogram_clean_z110.webp" alt="Tomogram slice">
 <img data-src="img/r3d/tomogram_19159_stride4_maxdistfeat4/slice_tomoencoder_z110_norm.webp" alt="TomoFind feature norm">
 <img data-src="img/r3d/tomogram_19159_stride4_maxdistfeat4/slice_tomotwin_z110_norm.webp" alt="TomoTwin feature norm">
 </div>
